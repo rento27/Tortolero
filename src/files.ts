@@ -1,4 +1,5 @@
-import { promises as fs } from "node:fs";
+import { createReadStream, promises as fs } from "node:fs";
+import { createInterface } from "node:readline";
 import path from "node:path";
 
 const MAX_READ_BYTES = 2 * 1024 * 1024;
@@ -17,25 +18,91 @@ async function assertText(file: string): Promise<void> {
   }
 }
 
+const IMAGE_TYPES: Record<string, string> = {
+  ".png": "image/png",
+  ".jpg": "image/jpeg",
+  ".jpeg": "image/jpeg",
+  ".gif": "image/gif",
+  ".webp": "image/webp",
+};
+const MAX_IMAGE_BYTES = 5 * 1024 * 1024;
+
+export function imageMimeType(file: string): string | undefined {
+  return IMAGE_TYPES[path.extname(file).toLowerCase()];
+}
+
+export async function readImage(file: string): Promise<{ data: string; mimeType: string }> {
+  const mimeType = imageMimeType(file);
+  if (!mimeType) throw new Error(`No es una imagen soportada: ${file}`);
+  const stat = await fs.stat(file);
+  if (stat.size > MAX_IMAGE_BYTES) {
+    throw new Error(`Imagen demasiado grande (${stat.size} bytes, maximo ${MAX_IMAGE_BYTES}).`);
+  }
+  return { data: (await fs.readFile(file)).toString("base64"), mimeType };
+}
+
+export async function readUrl(url: string, timeoutMs = 30000): Promise<string> {
+  const parsed = new URL(url);
+  if (parsed.protocol !== "http:" && parsed.protocol !== "https:") {
+    throw new Error(`Solo se admiten URL http o https: ${url}`);
+  }
+  const res = await fetch(parsed, { signal: AbortSignal.timeout(timeoutMs), redirect: "follow" });
+  if (!res.ok) throw new Error(`La URL respondio ${res.status} ${res.statusText}`);
+  const body = await res.text();
+  return body.length > MAX_READ_BYTES
+    ? `${body.slice(0, MAX_READ_BYTES)}\n[...recortado a ${MAX_READ_BYTES} caracteres de ${body.length}]`
+    : body;
+}
+
+/** Lee lineas de un archivo grande sin cargarlo entero en memoria. */
+async function readLinesStreaming(file: string, offset: number, limit: number) {
+  const scan = async (onLine: (line: string, index: number) => void) => {
+    const rl = createInterface({ input: createReadStream(file, { encoding: "utf8" }), crlfDelay: Infinity });
+    let index = 0;
+    for await (const line of rl) onLine(line, index++);
+    return index;
+  };
+  let start = offset;
+  let total: number | undefined;
+  if (offset < 0) {
+    total = await scan(() => {});
+    start = Math.max(0, total + offset);
+  }
+  const lines: string[] = [];
+  const counted = await scan((line, i) => {
+    if (i >= start && lines.length < limit) lines.push(line);
+  });
+  return { lines, start, total: total ?? counted };
+}
+
+/**
+ * Lee texto por lineas. offset negativo cuenta desde el final (como tail).
+ * Sin length se devuelven como maximo defaultLimit lineas.
+ */
 export async function readText(
   file: string,
   offset = 0,
   length?: number,
+  defaultLimit = 1000,
 ): Promise<string> {
   const stat = await fs.stat(file);
   if (!stat.isFile()) throw new Error(`No es un archivo: ${file}`);
-  if (stat.size > MAX_READ_BYTES) {
-    throw new Error(
-      `Archivo demasiado grande (${stat.size} bytes, maximo ${MAX_READ_BYTES}). Usa search_content para ubicar la parte que necesitas.`,
-    );
-  }
   await assertText(file);
-  const lines = (await fs.readFile(file, "utf8")).split("\n");
-  const end = length === undefined ? lines.length : offset + length;
-  const slice = lines.slice(offset, end);
+  const limit = length ?? defaultLimit;
+  let slice: string[];
+  let start: number;
+  let total: number;
+  if (stat.size > MAX_READ_BYTES) {
+    ({ lines: slice, start, total } = await readLinesStreaming(file, offset, limit));
+  } else {
+    const lines = (await fs.readFile(file, "utf8")).split("\n");
+    total = lines.length;
+    start = offset < 0 ? Math.max(0, total + offset) : offset;
+    slice = lines.slice(start, start + limit);
+  }
   const header =
-    offset > 0 || end < lines.length
-      ? `[lineas ${offset + 1}-${offset + slice.length} de ${lines.length}]\n`
+    start > 0 || start + slice.length < total
+      ? `[lineas ${start + 1}-${start + slice.length} de ${total}]\n`
       : "";
   return header + slice.join("\n");
 }
