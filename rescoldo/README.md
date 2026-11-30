@@ -34,7 +34,7 @@ Requiere `pandoc` y Node con `playwright` (Chromium).
 
 - **Fuente única:** el documento maestro es `postulacion/RESCOLDO_Postulacion_BloodWindow.md`. El PDF y el DOCX se generan desde él; no se editan a mano.
 - **Fuera del proyecto:** Nico Mejía, Ramón, La Sal Playa y todo material de terceros (menús, recetarios, libros, contratos del evento gastronómico).
-- **TZOMÉ** es un personaje de ficción contemporáneo y no corresponde a ninguna figura histórica ni deidad. No se le vincula con Colímotl.
+- **TZOMÉ es el rey Colimán (Colímotl)**, decisión de René del 29 nov 2026. Se basa en la tradición colimense que también lo llama Tzomé. Lo que se cuenta del rey se presenta como leyenda, no como historia comprobada. El pacto con el volcán, las piedras y los catorce son ficción propia.
 - **Mitología propia declarada:** se apoya en datos públicos de Colima, pero no atribuye creencias ni rituales a ninguna comunidad.
 
 ## Dossier visual

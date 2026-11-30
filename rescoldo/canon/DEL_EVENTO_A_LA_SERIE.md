@@ -34,7 +34,17 @@ En orden de precedencia:
 - **Nico Mejía, Ramón y La Sal Playa:** fuera del proyecto por decisión de René (29 nov 2026). No aparecen como equipo, sede, menú ni crédito.
 - **Todo lo gastronómico-operativo:** menú, precios, 14 lugares, funciones, Cajas de Ignición, mapping, proyectores y show control.
 - **Libros y material de Nico**, incluido el riesgo de licencia de *Valles de Colima* que señalaba el addendum.
-- **Colímotl:** no se usa. El acta ya exigía no identificar a TZOMÉ con él, y la serie evita cualquier vínculo con figuras históricas.
+- *(Revertido el 29 nov, ver abajo.)* La primera versión de la serie no usaba a Colímotl.
+
+## Decisión del 29 nov 2026: TZOMÉ es el rey Colimán
+
+René decide que TZOMÉ es el rey Colimán (Colímotl). Con eso se retoma la decisión del 16 de agosto («TZÓME se asume abiertamente como la memoria del rey») y se deja sin efecto, para la serie, el candado del acta del 7 de septiembre.
+
+- **Fuente narrativa:** el documento «RESCOLDO · consulta histórica», preparado para Tona (Kingston: `CONCENTRADO DE CHATGPT NOVIEMBRE 2026/ARCHIVO_POR_PROYECTO/_ADJUNTOS_SIN_CHAT/file_00000000117c81fda294ac49d760729f.dat`), capítulos V a VIII. Ahí está la guerra por la sal, las dos victorias, el grano repartido, el cerco, la subida al cráter, *«Tú no te vas. Yo te sostengo el fuego. Tú sostienes la memoria.»* y el segundo nombre, Tzomé.
+- **El nombre:** la Wikipedia en español dice «Tlatoani Colímotl o Tzomé». Según un chat del 26 de mayo, el Diccionario biográfico de historia antigua de México del IIH-UNAM registra a un «Tzome» que gobernaba Xicotlán y resistió a Sandoval. Esta segunda fuente no está verificada directamente. La Asociación de Cronistas de Colima no lo menciona, y Tello habla de un cacique «Soma».
+- **Cómo se presenta:** como leyenda («cuenta la leyenda», «la tradición también lo llama»), nunca como historia comprobada. Lo que la serie cuenta del reinado es tradición; el pacto con el volcán y los catorce son ficción propia.
+- **Pendiente:** confirmar la fuente del IIH-UNAM antes del pitch.
+- **Ojo:** las verificaciones «documentadas» de ese mismo documento salen de los libros de Nico. No se citan en la postulación.
 - **Guardianes del Fuego (el servicio):** no aplican a la serie.
 - **RT Studio Lab como persona moral:** sigue en proceso de constitución, así que la postulación va a nombre de René como persona física.
 

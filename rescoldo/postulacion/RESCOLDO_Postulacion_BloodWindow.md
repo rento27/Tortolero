@@ -22,7 +22,7 @@ subtitle: "Miniserie de género fantástico · 6 episodios · Postulación Blood
 
 ## 2. Logline
 
-Al pie de dos volcanes gemelos, uno vivo y otro apagado, catorce desconocidos reciben en su puerta una piedra negra y lisa. Mientras la tengan, el fuego no puede tocarlos. Tienen setenta y dos horas para devolverla antes de que el volcán despierte. Uno de ellos ya se quedó con la suya hace cincuenta y dos años, y desde entonces el fuego arde sin que nadie lo cuide.
+Cuenta la leyenda que el último rey de Colima, cercado por los españoles, subió al volcán con los suyos y se metió al fuego, y que la montaña no lo dejó morir. Quinientos años después, catorce desconocidos reciben una piedra negra que los protege del fuego. Tienen setenta y dos horas para devolverla al rey antes de que el volcán despierte. Uno de ellos ya se quedó con la suya una vez, y desde entonces el fuego arde sin que nadie lo cuide.
 
 ---
 
@@ -32,13 +32,13 @@ En Colima, el Volcán de Fuego entra en crisis. Protección Civil evacúa las ra
 
 **Lucía Arce** tiene treinta y seis años y maneja una pipa de agua. Hace veinte años provocó una quema de caña en la que murió su hermano menor. Su piedra dice *El que cae*. Pronto descubre que con la piedra en la mano puede tocar un comal al rojo sin quemarse. También descubre que el hombre que tiró la suya al río ardió por dentro esa misma noche, dentro de su camioneta cerrada.
 
-Una voz sin cuerpo empieza a hablarles desde las brasas, los cerillos y las veladoras. Se llama a sí misma **TZOMÉ**. Dice que le dieron poco tiempo y que después *vuelve abajo*. Dice que los llamó porque todavía creen, pero no dice en qué. Lo único que deja claro es su miedo: *"Catorce. Creí que mandarían menos. O que alguno guardaría la piedra."*
+Una voz sin cuerpo empieza a hablarles desde las brasas, los cerillos y las veladoras. Se llama a sí misma **TZOMÉ**. Es lo que quedó del **rey Colimán**, Colímotl, el último señor de Colima, a quien la tradición también llama Tzomé. Cuenta la leyenda que, cercado por los españoles, subió al cráter con los suyos y se metió al fuego, y que el volcán no lo dejó morir: lo guardó bajo la ceniza como se guarda una brasa. *"Yo te sostengo el fuego. Tú sostienes la memoria."* Dice que le dieron poco tiempo y que después *vuelve abajo*. Dice que los llamó porque todavía creen, pero no dice en qué. Lo único que deja claro es su miedo: *"Catorce. Creí que mandarían menos. O que alguno guardaría la piedra."*
 
 Las piedras guían a los catorce hasta una tumba de tiro prehispánica recién expuesta. La sacó a la luz la maquinaria de un fraccionamiento que **Marcela Iribe** levanta en las faldas del volcán. En el fondo, en la capa dura de tepetate, hay un muro con catorce nichos y un nombre labrado en cada uno. Uno de los nichos lleva cincuenta y dos años vacío.
 
 La miniserie avanza como una medición. Cada episodio fija **a qué distancia del fuego puede existir algo**: lo que cayó cerca se quemó; lo que la montaña arrojó lejos se enfrió y se volvió piedra lisa; lo que estuvo cerca el tiempo justo se volvió barro cocido y puede cargar comida. Los catorce aprenden las reglas tocándolas, y algunos pagan por aprenderlas.
 
-En el centro está **Tomás Ochoa**, un alfarero de Comala de sesenta y ocho años que lleva toda su vida haciendo perros de barro. En 1974, cuando tenía dieciséis, fue uno de los catorce. Se quedó con su piedra para salvarse, y su madre, **Tona**, la mujer que le había contado la historia del fuego, ardió en su lugar. Desde esa noche el fuego de la montaña quedó sin nadie que lo cuidara. TZOMÉ, que es lo que se dejó cerca del fuego a propósito para que el valle pudiera vivir lejos, se está apagando.
+En el centro está **Tomás Ochoa**, un alfarero de Comala de sesenta y ocho años que lleva toda su vida haciendo perros de barro. En 1974, cuando tenía dieciséis, fue uno de los catorce. Se quedó con su piedra para salvarse, y su madre, **Tona**, la mujer que le había contado la historia del fuego, ardió en su lugar. Desde esa noche el fuego de la montaña quedó sin nadie que lo cuidara. TZOMÉ, el rey que lleva quinientos años sosteniendo la memoria bajo la ceniza, se está apagando.
 
 Mientras el volcán avanza hacia la erupción, Marcela descubre lo que la piedra puede hacer y empieza a juntar las de los demás: quien carga siete no se quema con nada. Lucía tiene que decidir si devuelve lo que trae, a quién le corresponde quedarse cerca y qué precio cobra el fuego por cambiar de lugar.
 
@@ -54,10 +54,10 @@ RESCOLDO ocurre en el Colima actual, en un territorio con una geografía casi ú
 
 Sobre esos datos reales la serie levanta **una mitología propia, declarada como ficción**. No atribuye creencias a ninguna comunidad ni recrea rituales históricos. Sus reglas son estas:
 
-1. **Cada cincuenta y dos años el fuego necesita una mano.** La montaña arroja catorce piedras lejos y el mar las pule. Las piedras vuelven, una por una, a catorce personas.
+1. **El pacto.** El volcán guarda al rey bajo la ceniza: la montaña sostiene el fuego, el rey sostiene la memoria. Cada cincuenta y dos años le concede tres días y catorce invitados. Las piedras que la montaña arrojó lejos, pulidas por el mar, vuelven a catorce personas: *a ti sí te vi*.
 2. **La piedra guarda la distancia.** Viajó tan lejos que trae el frío consigo, y quien la carga no se quema. Esa protección se cobra: lo que rodea al portador se va acercando al fuego.
 3. **Setenta y dos horas.** Las piedras tienen que volver a sus nichos antes de que el volcán despierte. La que no vuelve deja el fuego sin cuidado.
-4. **TZOMÉ no puede tocar.** Es luz, calor y voz. Señala, mide y advierte. En toda la serie hace una sola acción física: un soplido.
+4. **TZOMÉ no puede tocar.** Es luz, calor y voz. Señala, mide y advierte. En toda la serie hace una sola acción física: un soplido. Y, como todavía dice la gente de Colima, *el volcán truena cuando maltratan a los descendientes del rey*.
 5. **El fuego no se apaga ni se vence. Se cuida.** La distancia correcta no se dice: se aprende con la mano.
 
 ### El tono
@@ -87,8 +87,8 @@ Conductora de una pipa de agua en Comala. A los quince años prendió una quema 
 **TOMÁS OCHOA (68) · *El que guarda.***
 Alfarero de Comala que ha hecho perros de barro toda su vida y cobra por ellos casi nada. Es amable y callado, y huele a horno. En 1974 fue uno de los catorce: guardó su piedra, sobrevivió, y su madre Tona ardió esa noche. Es el secreto de la serie y su corazón trágico. No es un villano, es la prueba de que guardar también quema. Su arco termina cuando por fin suelta.
 
-**TZOMÉ · *La voz.***
-Una presencia sin cuerpo que habla desde las brasas y aparece como luz y deformación del aire. Habla en frases cortas, nunca explica de más y tiene un humor seco. Sabe las distancias porque ocupa la única que nadie puede ocupar: la de demasiado cerca. Quiere un relevo, no una salida. Teme que alguien guarde la piedra. La gran revelación es lo que es: *"A lo que se queda cerca para que lo demás pueda irse lejos, a eso le decimos TZOMÉ."* Es un personaje de ficción contemporáneo y no representa a ninguna deidad ni figura histórica.
+**TZOMÉ · *El rey bajo la ceniza.***
+Lo que quedó del rey Colimán, Colímotl, el último señor de Colima, al que la tradición también llama Tzomé. Cuenta la leyenda que se hizo rey por una guerra por la sal, que venció dos veces a los hombres de hierro, que repartía el grano en los años malos y se quedaba sin comer, y que, cercado, subió al cráter con los suyos y se metió al fuego. El volcán no lo dejó morir: *"Tú no te vas. Yo te sostengo el fuego. Tú sostienes la memoria."* Quinientos años bajo la ceniza le quitaron el cuerpo, la cara y el trono, y se le pegaron los que vinieron después. Por eso habla en plural (*"peleamos", "nos quitaron"*). Habla desde las brasas, como luz y deformación del aire, en frases cortas y con humor seco. Quiere un relevo, no una salida. Teme que alguien guarde la piedra. Está inspirado en la leyenda colimense del rey Colimán; la serie no es una reconstrucción histórica y lo que cuenta de su reinado es tradición, no acta.
 
 **MARCELA IRIBE (52) · *El que avanza.***
 Desarrolladora inmobiliaria de Guadalajara. Su fraccionamiento en las faldas del volcán dejó la tumba al descubierto. Es inteligente, encantadora y convencida de que todo riesgo se puede administrar. Cuando entiende que la piedra protege del fuego, empieza a comprar, robar y negociar las de los demás. Es la antagonista humana: la que quiere tener el fuego en lugar de cuidarlo. Su castigo es un horror corporal lento. Entre más piedras carga, más lejos queda de todo, hasta que su piel se pule, se enfría y deja de sentir.
@@ -110,7 +110,7 @@ Un perro pelón sin dueño que empieza a seguir a Lucía desde el primer episodi
 
 ### Episodio 1 · «La montaña que ardía para nadie» *(Fuego · lo que cae cerca, lo que cae lejos)*
 
-En 1974, un muchacho ve desde una ladera cómo una mujer camina hacia la luz de un cráter. En el presente, el Volcán de Fuego entra en crisis y Comala amanece bajo la ceniza. Catorce personas reciben una piedra. Lucía descubre que con la suya puede tocar el fuego sin quemarse. Un portador que tiró su piedra al río aparece calcinado dentro de su camioneta cerrada, con los vidrios intactos. Desde las brasas de un fogón, TZOMÉ habla por primera vez. Al final, Lucía sigue el frío de la piedra hasta el fraccionamiento de Marcela Iribe y encuentra la tumba de tiro: catorce nichos, catorce nombres. Uno está vacío desde hace cincuenta y dos años.
+Cuenta la leyenda que, cercado por los españoles, el rey Colimán sube al cráter con los suyos y se mete al fuego. En 1974, un muchacho ve desde una ladera a su madre caminar hacia esa misma luz. En el presente, el Volcán de Fuego entra en crisis y Comala amanece bajo la ceniza. Catorce personas reciben una piedra. Lucía descubre que con la suya puede tocar el fuego sin quemarse. Un portador que tiró su piedra al río aparece calcinado dentro de su camioneta cerrada, con los vidrios intactos. Desde las brasas de un fogón, TZOMÉ habla por primera vez. Al final, Lucía sigue el frío de la piedra hasta el fraccionamiento de Marcela Iribe y encuentra la tumba de tiro: catorce nichos, catorce nombres. Uno está vacío desde hace cincuenta y dos años.
 
 ### Episodio 2 · «Los que aprendieron a esperar» *(Tierra · lo que el agua baja)*
 
@@ -118,7 +118,7 @@ Los portadores que siguen vivos se encuentran en la obra negra del fraccionamien
 
 ### Episodio 3 · «El trato» *(Maíz · la distancia que necesita una mano)*
 
-Las milpas de las faldas se ennegrecen de un día para otro. El video de Dafne muestra por primera vez la silueta de TZOMÉ en la reverberación del calor. En una cocina, durante un nixtamal con agua de ceniza, TZOMÉ les cuenta el trato más viejo del valle: *"Yo te alimento. Tú me siembras. Si nadie lo siembra, se acaba."* Marcela entiende el poder de la piedra y empieza a comprar las de los portadores más desesperados. A la mitad de la serie, Tomás confiesa que en 1974 fue uno de los catorce.
+Las milpas de las faldas se ennegrecen de un día para otro. El video de Dafne muestra por primera vez la silueta de TZOMÉ en la reverberación del calor. En una cocina, durante un nixtamal con agua de ceniza, TZOMÉ cuenta cómo gobernaba (repartía el grano en los años malos y se quedaba sin comer) y el trato más viejo del valle: *"Yo te alimento. Tú me siembras. Si nadie lo siembra, se acaba."* Marcela entiende el poder de la piedra y empieza a comprar las de los portadores más desesperados. A la mitad de la serie, Tomás confiesa que en 1974 fue uno de los catorce.
 
 ### Episodio 4 · «La misma olla» *(Raíces · hacia abajo)*
 
@@ -126,11 +126,11 @@ Lucía, Tomás, Dafne y el xolo bajan al fondo de la tumba de tiro. Ahí están 
 
 ### Episodio 5 · «Lo que da y lo que cobra» *(Sal y Mar · lo que conserva también cobra)*
 
-Para entender de dónde vienen las piedras, el grupo baja con Cheque a las salinas de Cuyutlán y después al mar. La sal conserva y cobra. El mar devuelve lo que la montaña arrojó, ya sin filo. Cheque paga con su vida en el oleaje para devolverle a Lucía una piedra que el mar se llevó. Marcela, lisa, fría y casi sin rostro, intenta subir al cráter para quedarse con el fuego. Lucía recibe la oferta que la tienta desde el principio: quedarse con la piedra y no volver a quemarse nunca.
+Para entender de dónde vienen las piedras, el grupo baja con Cheque a las salinas de Cuyutlán y después al mar. Ahí TZOMÉ cuenta la guerra por la sal que lo hizo rey y los barcos que llegaron por el mar. La sal conserva y cobra. El mar devuelve lo que la montaña arrojó, ya sin filo. Cheque paga con su vida en el oleaje para devolverle a Lucía una piedra que el mar se llevó. Marcela, lisa, fría y casi sin rostro, intenta subir al cráter para quedarse con el fuego. Lucía recibe la oferta que la tienta desde el principio: quedarse con la piedra y no volver a quemarse nunca.
 
 ### Episodio 6 · «Tú te quedas cerca» *(Brasa y Rescoldo · la distancia que necesita cuidado)*
 
-Es la noche de la erupción. Las brasas no tienen llama y queman más. En la tumba los portadores que quedan devuelven sus piedras uno por uno, mientras TZOMÉ los nombra solo a los que llegaron: *"A ti sí te vi."* Tomás, el que guarda, suelta por fin la piedra de 1974 y llena el nicho vacío. TZOMÉ revela lo que es. Lucía comprende que el relevo no es morir ni volverse voz, sino quedarse cerca: atender el fuego. Afuera, una fogata que lleva toda la serie encendida y sola recibe por primera vez una mano. *"El fuego no se apagó. Solo cambió de lugar."* Negro. Coda: en una playa de Manzanillo, en 2078, una niña recoge del agua una piedra negra y lisa.
+Es la noche de la erupción. Las brasas no tienen llama y queman más. En la tumba los portadores que quedan devuelven sus piedras uno por uno, mientras TZOMÉ los nombra solo a los que llegaron: *"A ti sí te vi."* Tomás, el que guarda, suelta por fin la piedra de 1974 y llena el nicho vacío. TZOMÉ dice por fin quién fue y qué le dijo el volcán la noche que subió. Lucía comprende que el relevo no es morir ni volverse voz, sino quedarse cerca: atender el fuego. Afuera, una fogata que lleva toda la serie encendida y sola recibe por primera vez una mano. *"El fuego no se apagó. Solo cambió de lugar."* Negro. Coda: en una playa de Manzanillo, en 2078, una niña recoge del agua una piedra negra y lisa.
 
 ---
 
@@ -138,7 +138,15 @@ Es la noche de la erupción. Las brasas no tienen llama y queman más. En la tum
 
 ### Episodio 1 · «La montaña que ardía para nadie»
 
-**COLD OPEN · LADERA DEL VOLCÁN DE FUEGO · NOCHE · 1974**
+**COLD OPEN · BORDE DEL CRÁTER · AMANECER · 1523**
+
+Un hombre sin corona, flaco de días sin comer, mira desde el borde del cráter su valle entero, punteado de antorchas que no son suyas: cientos de puntos naranjas que entran en los pueblos que él convenció uno por uno. Detrás de él, los suyos: su familia, sus guerreros, las mujeres de su casa. No dice nada. Se da la vuelta, mira hacia adentro del cráter y se mete al fuego. Los demás lo siguen, uno tras otro, sin que nadie dé una orden.
+
+La lava no lo consume. Lo cubre de ceniza, como se tapa una brasa para que dure. Desde lo hondo, una voz que es la montaña:
+
+> **LA MONTAÑA (V.O.):** Tú no te vas.
+
+**LADERA DEL VOLCÁN DE FUEGO · NOCHE · 1974**
 
 Un muchacho de dieciséis años, TOMÁS, corre cuesta arriba entre la milpa, con la camisa empapada. Aprieta algo en el puño. El cielo es naranja. Arriba, en la boca del cráter, hay una luz que no parpadea como el fuego. Respira.
 
@@ -266,4 +274,4 @@ Manzanillo, Colima. Creador del universo de RESCOLDO, que desarrolla desde 2026 
 
 ## Anexo B · Nota sobre originalidad y derechos
 
-RESCOLDO es una obra original de René Manuel Tortolero Roldán. La mitología de la serie (las piedras, los nichos, el ciclo, TZOMÉ y sus reglas) es una invención contemporánea declarada como ficción. Se apoya en datos geográficos y arqueológicos de conocimiento público sobre Colima: los volcanes gemelos, las tumbas de tiro, los perros de barro y las salinas de Cuyutlán. No atribuye creencias, rituales ni personajes a ninguna comunidad real. TZOMÉ es un personaje de ficción y no corresponde a ninguna figura histórica ni deidad. Los personajes, nombres y hechos de la serie son ficticios.
+RESCOLDO es una obra original de René Manuel Tortolero Roldán. Se inspira en la leyenda colimense del rey Colimán (Colímotl), al que la tradición también llama Tzomé, y en datos geográficos y arqueológicos de conocimiento público sobre Colima: los volcanes gemelos, las tumbas de tiro, los perros de barro y las salinas de Cuyutlán. Lo que la serie cuenta del rey es tradición, no acta; no pretende ser una reconstrucción histórica. El pacto con el volcán, las piedras, los nichos y el ciclo de los catorce son mitología propia declarada como ficción. La serie no habla en nombre de ninguna comunidad. Los personajes contemporáneos, sus nombres y sus hechos son ficticios.
