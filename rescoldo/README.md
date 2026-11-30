@@ -15,6 +15,8 @@ rescoldo/
 │   ├── RESCOLDO_Postulacion_BloodWindow.pdf  ← lo que se envía
 │   ├── RESCOLDO_Postulacion_BloodWindow.docx ← versión editable
 │   └── CORREO_DE_ENVIO.md             ← texto del correo a contacto@bloodwindow.mx
+├── dossier/
+│   └── RESCOLDO_Dossier_BloodWindow.html  ← DOSSIER VISUAL (17 págs., usa las imágenes de img/)
 ├── canon/
 │   └── DEL_EVENTO_A_LA_SERIE.md       ← qué se conservó del canon y qué se dejó fuera
 └── build.sh                           ← regenera PDF y DOCX desde el .md
@@ -34,3 +36,13 @@ Requiere `pandoc` y Node con `playwright` (Chromium).
 - **Fuera del proyecto:** Nico Mejía, Ramón, La Sal Playa y todo material de terceros (menús, recetarios, libros, contratos del evento gastronómico).
 - **TZOMÉ** es un personaje de ficción contemporáneo y no corresponde a ninguna figura histórica ni deidad. No se le vincula con Colímotl.
 - **Mitología propia declarada:** se apoya en datos públicos de Colima, pero no atribuye creencias ni rituales a ninguna comunidad.
+
+## Dossier visual
+
+`dossier/RESCOLDO_Dossier_BloodWindow.html` es la versión que se envía: 17 páginas horizontales con fotogramas de los videos de RESCOLDO (Huehuetéotl, Apertura, Tona) y la exploración visual de TZOMÉ.
+
+Las imágenes no están en el repo. Viven en el Kingston, en `/Volumes/RESCATE_KINGSTON/_DOSSIER_BLOODWINDOW/img/`, junto a una copia del HTML con el contacto ya lleno.
+
+Para sacar el PDF: abre el HTML en Chrome, presiona Cmd+P, elige **Guardar como PDF**, márgenes **Ninguno** y activa **Gráficos de fondo**.
+
+En el dossier se dejaron fuera los fotogramas con marcas o personas de La Sal y Nico, y las escenas del evento gastronómico.

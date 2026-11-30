@@ -1,0 +1,407 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>RESCOLDO · Dossier · Blood Window × Disney 2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  @page { size: 13.333in 7.5in; margin: 0; }
+  :root{
+    --ink:#0a0807; --paper:#efe6dc; --dim:#b9aa9b; --ember:#e0662a; --ember2:#f3a04a; --ash:#2a231e; --line:rgba(239,230,220,.18);
+  }
+  *{ box-sizing:border-box; -webkit-print-color-adjust:exact; print-color-adjust:exact; }
+  html,body{ margin:0; padding:0; background:#000; }
+  body{ font-family:"Cormorant Garamond", Georgia, serif; color:var(--paper); }
+  .page{ width:13.333in; height:7.5in; position:relative; overflow:hidden; background:var(--ink); page-break-after:always; break-after:page; }
+  .page:last-child{ page-break-after:auto; }
+  .bg{ position:absolute; inset:0; background-size:cover; background-position:center; }
+  .shade-l::after{ content:""; position:absolute; inset:0; background:linear-gradient(90deg, rgba(10,8,7,.96) 0%, rgba(10,8,7,.86) 38%, rgba(10,8,7,.25) 68%, rgba(10,8,7,0) 100%); }
+  .shade-r::after{ content:""; position:absolute; inset:0; background:linear-gradient(270deg, rgba(10,8,7,.96) 0%, rgba(10,8,7,.86) 38%, rgba(10,8,7,.25) 68%, rgba(10,8,7,0) 100%); }
+  .shade-b::after{ content:""; position:absolute; inset:0; background:linear-gradient(0deg, rgba(10,8,7,.97) 0%, rgba(10,8,7,.7) 35%, rgba(10,8,7,.1) 70%, rgba(10,8,7,.35) 100%); }
+  .shade-full::after{ content:""; position:absolute; inset:0; background:rgba(10,8,7,.72); }
+  .content{ position:absolute; z-index:2; }
+  .kicker{ font-family:Inter, Helvetica, sans-serif; font-size:10.5pt; letter-spacing:.32em; text-transform:uppercase; color:var(--ember2); font-weight:500; }
+  .num{ font-family:Inter, sans-serif; font-weight:300; color:var(--ember); font-size:11pt; letter-spacing:.2em; }
+  h1,h2,h3{ font-weight:500; margin:0; }
+  h2{ font-size:40pt; line-height:1.02; letter-spacing:.01em; margin-top:8px; }
+  h3{ font-size:21pt; line-height:1.1; }
+  p{ font-size:14.5pt; line-height:1.42; margin:0 0 10px; color:#e9dfd4; }
+  .sm p, p.sm{ font-size:12.5pt; line-height:1.38; }
+  .xs p, p.xs{ font-size:11.2pt; line-height:1.36; }
+  em{ color:#f6e2c8; }
+  .rule{ width:64px; height:2px; background:var(--ember); margin:16px 0 18px; }
+  .quote{ font-style:italic; font-size:24pt; line-height:1.25; color:#f6e2c8; }
+  .footer{ position:absolute; z-index:3; bottom:.28in; left:.6in; right:.6in; display:flex; justify-content:space-between; font-family:Inter, sans-serif; font-size:7.5pt; letter-spacing:.28em; text-transform:uppercase; color:rgba(239,230,220,.45); }
+  .caption{ position:absolute; z-index:3; font-family:Inter, sans-serif; font-size:7.5pt; letter-spacing:.18em; text-transform:uppercase; color:rgba(239,230,220,.6); }
+  .tag{ display:inline-block; font-family:Inter, sans-serif; font-size:8.5pt; letter-spacing:.2em; text-transform:uppercase; border:1px solid var(--line); padding:5px 10px; margin:0 6px 6px 0; color:var(--dim); }
+  .grid{ display:grid; gap:8px; }
+  .tile{ background-size:cover; background-position:center; position:relative; }
+  .tile .lbl{ position:absolute; left:10px; bottom:8px; font-family:Inter, sans-serif; font-size:7.5pt; letter-spacing:.2em; text-transform:uppercase; color:#fff; text-shadow:0 1px 6px #000; }
+  .card{ border-top:1px solid var(--line); padding-top:10px; }
+  .card h4{ font-family:Inter, sans-serif; font-size:9pt; letter-spacing:.24em; text-transform:uppercase; color:var(--ember2); margin:0 0 4px; font-weight:600; }
+  .card .who{ font-size:17pt; color:#fff; margin-bottom:4px; }
+  .ep-n{ font-family:Inter, sans-serif; font-weight:300; font-size:64pt; line-height:.9; color:rgba(224,102,42,.85); }
+  .scene{ font-family:Inter, sans-serif; font-size:8.6pt; letter-spacing:.2em; text-transform:uppercase; color:var(--ember2); margin:12px 0 4px; font-weight:600; }
+  .two{ column-count:2; column-gap:.45in; }
+  .two p{ break-inside:avoid-column; }
+  .dlg{ margin:4px 0 8px 18px; font-size:12pt; line-height:1.35; }
+  .dlg b{ font-family:Inter, sans-serif; font-size:8.5pt; letter-spacing:.15em; color:var(--ember2); font-weight:600; }
+  .rules li{ font-size:13.5pt; line-height:1.36; margin-bottom:8px; color:#e9dfd4; }
+  .rules li b{ color:#fff; font-weight:600; }
+  ol.rules{ padding-left:22px; margin:0; }
+  .strip{ position:absolute; left:0; right:0; display:grid; grid-template-columns:repeat(6,1fr); gap:6px; }
+</style>
+</head>
+<body>
+
+<!-- 1 · PORTADA -->
+<section class="page">
+  <div class="bg shade-b" style="background-image:url(img/hue_08.jpg)"></div>
+  <div class="content" style="left:.75in; bottom:.95in; right:.75in;">
+    <div class="kicker">Miniserie de género fantástico · 6 episodios · Folk horror / Dark fantasy</div>
+    <h1 style="font-size:104pt; letter-spacing:.14em; line-height:1; margin:14px 0 6px; font-weight:500;">RESCOLDO</h1>
+    <div class="quote" style="font-size:22pt;">El fuego no se apagó. Solo cambió de lugar.</div>
+  </div>
+  <div class="footer"><span>Blood Window × Disney · Convocatoria 2026</span><span>Una serie de René Tortolero · Colima, México</span></div>
+</section>
+
+<!-- 2 · TÍTULO + LOGLINE -->
+<section class="page">
+  <div class="bg shade-r" style="background-image:url(img/ape_25.jpg); background-position:20% center;"></div>
+  <div class="content" style="right:.75in; top:.85in; width:6.3in;">
+    <div class="num">01 · TÍTULO</div>
+    <h2>RESCOLDO</h2>
+    <p class="sm" style="margin-top:10px;"><em>Rescoldo:</em> brasa menuda que queda oculta bajo la ceniza. Parece que el fuego ya se acabó, pero sigue vivo debajo. Si nadie lo atiende, se enfría. Si alguien sopla de más, se consume.</p>
+    <div class="rule"></div>
+    <div class="num">02 · LOGLINE</div>
+    <p style="font-size:19pt; line-height:1.36; margin-top:10px; color:#f4ebe1;">Al pie de dos volcanes gemelos, uno vivo y otro apagado, catorce desconocidos reciben en su puerta una piedra negra y lisa. Mientras la tengan, el fuego no puede tocarlos. Tienen setenta y dos horas para devolverla antes de que el volcán despierte. Uno de ellos ya se quedó con la suya hace cincuenta y dos años, y desde entonces el fuego arde sin que nadie lo cuide.</p>
+  </div>
+  <div class="footer"><span>RESCOLDO</span><span>02</span></div>
+</section>
+
+<!-- 3 · SINOPSIS I -->
+<section class="page">
+  <div class="bg shade-l" style="background-image:url(img/hue_01.jpg)"></div>
+  <div class="content" style="left:.75in; top:.75in; width:7.2in;">
+    <div class="num">03 · SINOPSIS GENERAL</div>
+    <h2 style="font-size:32pt;">Catorce piedras. Setenta y dos horas.</h2>
+    <div class="rule"></div>
+    <div class="sm">
+    <p>En Colima, el Volcán de Fuego entra en crisis. Protección Civil evacúa las rancherías de las faldas y en Comala cae ceniza sobre los techos. Esa misma madrugada, catorce personas que no se conocen encuentran en su puerta una piedra volcánica negra, lisa y fría. La piedra no trae su nombre. Trae otro: <em>El que guarda. El que espera. El que cae. El que cree.</em></p>
+    <p><b>Lucía Arce</b> tiene treinta y seis años y maneja una pipa de agua. Hace veinte años provocó una quema de caña en la que murió su hermano menor. Su piedra dice <em>El que cae</em>. Pronto descubre que con la piedra en la mano puede tocar un comal al rojo sin quemarse. También descubre que el hombre que tiró la suya al río ardió por dentro esa misma noche, dentro de su camioneta cerrada.</p>
+    <p>Una voz sin cuerpo empieza a hablarles desde las brasas, los cerillos y las veladoras. Se llama a sí misma <b>TZOMÉ</b>. Dice que le dieron poco tiempo y que después <em>vuelve abajo</em>. Lo único que deja claro es su miedo: <em>"Catorce. Creí que mandarían menos. O que alguno guardaría la piedra."</em></p>
+    </div>
+  </div>
+  <div class="footer"><span>RESCOLDO · Sinopsis</span><span>03</span></div>
+</section>
+
+<!-- 4 · SINOPSIS II -->
+<section class="page">
+  <div class="bg shade-r" style="background-image:url(img/hue_16.jpg)"></div>
+  <div class="content" style="right:.75in; top:.75in; width:7.3in;">
+    <div class="num">03 · SINOPSIS GENERAL</div>
+    <div class="rule"></div>
+    <div class="sm">
+    <p>Las piedras guían a los catorce hasta una tumba de tiro prehispánica recién expuesta por la maquinaria de un fraccionamiento que <b>Marcela Iribe</b> levanta en las faldas del volcán. En el fondo, en la capa dura de tepetate, hay un muro con catorce nichos y un nombre labrado en cada uno. Uno de los nichos lleva cincuenta y dos años vacío.</p>
+    <p>La miniserie avanza como una medición. Cada episodio fija <b>a qué distancia del fuego puede existir algo</b>: lo que cayó cerca se quemó; lo que la montaña arrojó lejos se enfrió y se volvió piedra lisa; lo que estuvo cerca el tiempo justo se volvió barro cocido y puede cargar comida.</p>
+    <p>En el centro está <b>Tomás Ochoa</b>, un alfarero de Comala que lleva toda su vida haciendo perros de barro. En 1974 fue uno de los catorce: se quedó con su piedra para salvarse, y su madre, <b>Tona</b>, ardió en su lugar. Desde esa noche el fuego quedó sin nadie que lo cuidara. TZOMÉ, lo que se dejó cerca del fuego a propósito para que el valle pudiera vivir lejos, se está apagando.</p>
+    <p>Mientras el volcán avanza hacia la erupción, Marcela empieza a juntar las piedras de los demás. Lucía tiene que decidir si devuelve lo que trae, a quién le corresponde quedarse cerca y qué precio cobra el fuego por cambiar de lugar.</p>
+    <p><b>El arco se cierra en una sola temporada.</b> La pregunta que abre el primer episodio, <em>¿quién cuida el fuego?</em>, se contesta en el último con una imagen: una mano humana entra al cuadro y aviva una fogata que llevaba cincuenta y dos años sola.</p>
+    </div>
+  </div>
+  <div class="footer"><span>RESCOLDO · Sinopsis</span><span>04</span></div>
+</section>
+
+<!-- 5 · UNIVERSO -->
+<section class="page">
+  <div class="bg shade-l" style="background-image:url(img/hue_13.jpg)"></div>
+  <div class="content" style="left:.75in; top:.7in; width:7.4in;">
+    <div class="num">04 · EL UNIVERSO</div>
+    <h2 style="font-size:32pt;">Un territorio nacido del fuego</h2>
+    <div class="rule"></div>
+    <p class="sm">Colima actual: dos volcanes pegados, uno activo y otro dormido bajo la nieve; el mar a un día de camino del cráter; lagunas donde el sol deja sal; y debajo de la milpa, el tepetate, donde se detienen las raíces y donde los antiguos cavaban sus tumbas de tiro, con ollas rotas a propósito y perros de barro, <em>comida para el camino</em>. Sobre esos datos reales, una <b>mitología propia, declarada como ficción</b>:</p>
+    <ol class="rules">
+      <li><b>Cada 52 años el fuego necesita una mano.</b> La montaña arroja catorce piedras lejos, el mar las pule y vuelven a catorce personas.</li>
+      <li><b>La piedra guarda la distancia.</b> Quien la carga no se quema. Lo que lo rodea se va acercando al fuego.</li>
+      <li><b>Setenta y dos horas.</b> La piedra que no vuelve a su nicho deja el fuego sin cuidado.</li>
+      <li><b>TZOMÉ no puede tocar.</b> Es luz, calor y voz. En toda la serie hace una sola acción física: un soplido.</li>
+      <li><b>El fuego no se vence. Se cuida.</b> La distancia correcta no se dice: se aprende con la mano.</li>
+    </ol>
+  </div>
+  <div class="footer"><span>RESCOLDO · Universo</span><span>05</span></div>
+</section>
+
+<!-- 6 · TONO -->
+<section class="page">
+  <div class="grid" style="position:absolute; inset:0; grid-template-columns:1.25fr 1fr 1fr; grid-template-rows:1fr 1fr; gap:6px;">
+    <div class="tile" style="grid-row:span 2; background-image:url(img/hue_05.jpg)"></div>
+    <div class="tile" style="background-image:url(img/hue_22.jpg)"></div>
+    <div class="tile" style="background-image:url(img/ape_05.jpg)"></div>
+    <div class="tile" style="background-image:url(img/ton_24.jpg)"></div>
+    <div class="tile" style="background-image:url(img/ape_15.jpg)"></div>
+  </div>
+  <div class="content" style="left:.6in; top:.6in; width:4.9in; background:rgba(10,8,7,.88); padding:.38in .4in .3in; border-top:2px solid var(--ember);">
+    <div class="num">04 · TONO</div>
+    <h3 style="margin:8px 0 10px;">El miedo viene del calor, no de la oscuridad.</h3>
+    <p class="xs">Folk horror contenido, con momentos puntuales de horror corporal y una melancolía de fondo: el aire que se deforma sobre el asfalto, la ceniza que cae como nieve tibia, un comal que nadie prendió y está al rojo, la piel que empieza a pulirse como piedra de playa.</p>
+    <p class="xs">Atmósfera de <em>Huesera</em>. Reloj cíclico como <em>Dark</em>. Horror íntimo en comunidad como <em>Midnight Mass</em>. Con un rasgo propio: <b>el monstruo es una fuerza de la naturaleza que no es mala.</b> Nadie puede derrotarla. Sólo cuidarla.</p>
+    <div style="margin-top:8px;"><span class="tag">Folk horror</span><span class="tag">Dark fantasy</span><span class="tag">Horror corporal</span></div>
+  </div>
+  <div class="caption" style="right:.3in; bottom:.2in;">Desarrollo visual · René Tortolero</div>
+</section>
+
+<!-- 7 · PROPUESTA NARRATIVA -->
+<section class="page">
+  <div class="bg shade-full" style="background-image:url(img/hue_07.jpg)"></div>
+  <div class="content" style="left:.75in; right:.75in; top:.65in;">
+    <div class="num">04 · PROPUESTA NARRATIVA</div>
+    <h2 style="font-size:32pt;">Seis distancias del fuego</h2>
+    <div class="rule"></div>
+    <div style="display:grid; grid-template-columns:repeat(2,1fr); gap:.2in .5in;">
+      <div class="card"><h4>Una distancia por episodio</h4><p class="xs">Cada capítulo mide qué ocurre a una distancia del fuego: lo que se quema, lo que se vuelve comestible, lo que se pierde. Cada episodio deja la condición física que obliga al siguiente.</p></div>
+      <div class="card"><h4>Los nombres cambian de sentido</h4><p class="xs"><em>El que cae, El que guarda, El que cree.</em> Al principio parecen una etiqueta; al final son la acción que cada uno tiene que cumplir.</p></div>
+      <div class="card"><h4>Un solo motivo visual: la mano</h4><p class="xs">La mano que se acerca y se retira, que suelta o que guarda. La serie termina cuando una mano por fin cuida el fuego.</p></div>
+      <div class="card"><h4>Lo cotidiano como terror</h4><p class="xs">El nixtamal, la sal, la brasa y el barro: actos domésticos colimenses que se vuelven escenarios de horror y de revelación.</p></div>
+    </div>
+    <div class="card" style="margin-top:.22in; border-top:2px solid var(--ember);"><h4>Por qué miniserie</h4><p class="xs">Un reloj cerrado de setenta y dos horas, encadenado a un ciclo de cincuenta y dos años. Seis episodios recorren seis distancias, desarrollan un grupo de catorce desde cinco protagonistas y cierran el ciclo. El final responde la pregunta inicial. No hay gancho pendiente.</p></div>
+  </div>
+  <div class="footer"><span>RESCOLDO · Propuesta</span><span>07</span></div>
+</section>
+
+<!-- 8 · TZOMÉ -->
+<section class="page">
+  <div style="position:absolute; left:0; top:0; bottom:0; width:5.1in; background:url(img/tz3.jpg) center/cover;"></div>
+  <div style="position:absolute; left:5.1in; top:0; bottom:0; width:2.4in; background:url(img/hue_20.jpg) 45% center/cover;"></div>
+  <div class="content" style="left:8.0in; right:.65in; top:.8in;">
+    <div class="num">05 · PERSONAJES</div>
+    <h2>TZOMÉ</h2>
+    <div class="kicker" style="margin-top:6px;">La voz</div>
+    <div class="rule"></div>
+    <p class="sm">Una presencia sin cuerpo que habla desde las brasas y aparece como luz y deformación del aire. Frases cortas, humor seco, nunca explica de más. Sabe las distancias porque ocupa la única que nadie puede ocupar: <em>la de demasiado cerca</em>.</p>
+    <p class="sm">Quiere un relevo, no una salida. Teme que alguien guarde la piedra.</p>
+    <p class="quote" style="font-size:16pt; margin-top:14px;">"A lo que se queda cerca para que lo demás pueda irse lejos, a eso le decimos TZOMÉ."</p>
+    <p class="xs" style="color:var(--dim); margin-top:14px;">Personaje de ficción contemporáneo. No representa a ninguna deidad ni figura histórica.</p>
+  </div>
+  <div class="caption" style="left:.25in; bottom:.2in;">Exploración visual · TZOMÉ cuando se deja ver</div>
+</section>
+
+<!-- 9 · PERSONAJES -->
+<section class="page">
+  <div class="content" style="left:.65in; right:.65in; top:.45in;">
+    <div class="num">05 · PERSONAJES PRINCIPALES</div>
+    <div style="display:grid; grid-template-columns:1fr 1fr 1fr; gap:.28in .38in; margin-top:.2in;">
+      <div>
+        <div class="tile" style="height:1.32in; background-image:url(img/hue_24.jpg); background-position:center 40%;"></div>
+        <div class="card" style="border:0; padding-top:8px;"><h4>El que cae</h4><div class="who">Lucía Arce · 36</div><p class="xs">Conductora de pipa de agua en Comala. A los quince prendió una quema de caña en la que murió su hermano. La piedra le da lo único que nunca tuvo: tocar el fuego sin consecuencias. Va de huir del fuego a cuidarlo. <em>"Sin el que cae, ninguno de los otros trece significa nada."</em></p></div>
+      </div>
+      <div>
+        <div class="tile" style="height:1.32in; background-image:url(img/ton_20.jpg);"></div>
+        <div class="card" style="border:0; padding-top:8px;"><h4>El que guarda</h4><div class="who">Tomás Ochoa · 68</div><p class="xs">Alfarero de perros de barro. En 1974 guardó su piedra y su madre, Tona, ardió esa noche. El secreto de la serie y su corazón trágico: la prueba de que guardar también quema. Su arco termina cuando por fin suelta.</p></div>
+      </div>
+      <div>
+        <div class="tile" style="height:1.32in; background-image:url(img/hue_22.jpg);"></div>
+        <div class="card" style="border:0; padding-top:8px;"><h4>El que avanza</h4><div class="who">Marcela Iribe · 52</div><p class="xs">Desarrolladora inmobiliaria cuyo fraccionamiento expuso la tumba. Cuando entiende que la piedra protege del fuego, compra, roba y negocia las de los demás. Quiere tener el fuego, no cuidarlo. Entre más piedras carga, más lejos queda de todo: su piel se pule y se enfría.</p></div>
+      </div>
+      <div>
+        <div class="tile" style="height:1.32in; background-image:url(img/ape_15.jpg);"></div>
+        <div class="card" style="border:0; padding-top:8px;"><h4>El que cree</h4><div class="who">Dafne Salazar · 24</div><p class="xs">Creadora de contenido paranormal de Guadalajara. La única que cree desde el principio. Su cámara registra lo que el ojo no ve: la silueta de TZOMÉ en el calor. Lleva la piedra catorce, la que completa el sistema.</p></div>
+      </div>
+      <div>
+        <div class="tile" style="height:1.32in; background-image:url(img/ton_21.jpg);"></div>
+        <div class="card" style="border:0; padding-top:8px;"><h4>El que reparte</h4><div class="who">Ezequiel "Cheque" Ramos · 47</div><p class="xs">Salinero de Cuyutlán y pescador. En el año malo abre lo suyo. Conoce la sal y el mar: <em>"Lo que se guarda con sal, siempre lo cobra alguien."</em> Lleva al grupo al lugar de donde vienen las piedras.</p></div>
+      </div>
+      <div>
+        <div class="tile" style="height:1.32in; background-image:url(img/ape_07.jpg);"></div>
+        <div class="card" style="border:0; padding-top:8px;"><h4>1974 · y el xolo</h4><div class="who">Tona</div><p class="xs">Madre de Tomás, la mujer que contaba la historia del fuego. Se quedó cerca en lugar de su hijo. Y <b>el xolo</b>: un perro pelón sin dueño que sigue a Lucía. Acompaña, no guía. Es el perro que va contigo en el camino y no se come.</p></div>
+      </div>
+    </div>
+  </div>
+  <div class="footer"><span>RESCOLDO · Personajes</span><span>09</span></div>
+</section>
+
+<!-- 10 · EPISODIOS 1-2 -->
+<section class="page">
+  <div style="position:absolute; inset:0; display:grid; grid-template-columns:1fr 1fr;">
+    <div style="position:relative;">
+      <div class="bg shade-b" style="background-image:url(img/hue_01.jpg)"></div>
+      <div class="content" style="left:.6in; right:.45in; bottom:.6in;">
+        <div class="ep-n">01</div>
+        <div class="kicker" style="margin:6px 0 4px;">Fuego · lo que cae cerca, lo que cae lejos</div>
+        <h3>La montaña que ardía para nadie</h3>
+        <p class="xs" style="margin-top:8px;">1974: un muchacho ve a una mujer caminar hacia la luz de un cráter. Hoy, el volcán entra en crisis y catorce personas reciben una piedra. Lucía toca el fuego sin quemarse. Un portador que tiró la suya al río aparece calcinado dentro de su camioneta cerrada. TZOMÉ habla por primera vez. Al final, la tumba: catorce nichos, uno vacío desde hace cincuenta y dos años.</p>
+      </div>
+    </div>
+    <div style="position:relative;">
+      <div class="bg shade-b" style="background-image:url(img/hue_14.jpg)"></div>
+      <div class="content" style="left:.45in; right:.6in; bottom:.6in;">
+        <div class="ep-n">02</div>
+        <div class="kicker" style="margin:6px 0 4px;">Tierra · lo que el agua baja</div>
+        <h3>Los que aprendieron a esperar</h3>
+        <p class="xs" style="margin-top:8px;">Los sobrevivientes se encuentran en la obra negra bajo la ceniza. TZOMÉ marca la regla: setenta y dos horas, <em>"esto no se repite"</em>. Una lluvia amenaza con bajar un lahar. Aprenden de la peor forma que quien rompe su piedra se rompe con ella. Tomás llega sin que nadie lo llame y sabe demasiado.</p>
+      </div>
+    </div>
+  </div>
+  <div class="footer"><span>RESCOLDO · Episodios</span><span>10</span></div>
+</section>
+
+<!-- 11 · EPISODIOS 3-4 -->
+<section class="page">
+  <div style="position:absolute; inset:0; display:grid; grid-template-columns:1fr 1fr;">
+    <div style="position:relative;">
+      <div class="bg shade-b" style="background-image:url(img/ton_09.jpg)"></div>
+      <div class="content" style="left:.6in; right:.45in; bottom:.6in;">
+        <div class="ep-n">03</div>
+        <div class="kicker" style="margin:6px 0 4px;">Maíz · la distancia que necesita una mano</div>
+        <h3>El trato</h3>
+        <p class="xs" style="margin-top:8px;">Las milpas se ennegrecen en una noche. El video de Dafne muestra la silueta de TZOMÉ en el calor. Durante un nixtamal con agua de ceniza, TZOMÉ cuenta el trato más viejo del valle: <em>"Yo te alimento. Tú me siembras."</em> Marcela empieza a comprar piedras. A la mitad de la serie, Tomás confiesa que en 1974 fue uno de los catorce.</p>
+      </div>
+    </div>
+    <div style="position:relative;">
+      <div class="bg shade-b" style="background-image:url(img/ape_12.jpg)"></div>
+      <div class="content" style="left:.45in; right:.6in; bottom:.6in;">
+        <div class="ep-n">04</div>
+        <div class="kicker" style="margin:6px 0 4px;">Raíces · hacia abajo</div>
+        <h3>La misma olla</h3>
+        <p class="xs" style="margin-top:8px;">Al fondo de la tumba de tiro: ollas rotas a propósito (<em>"lo que se va, se va roto"</em>) y perros de barro. Tomás cuenta la noche de 1974. Lucía descubre que la quema que mató a su hermano también fue obra del fuego que nadie cuidaba. Arriba, Marcela ya carga siete piedras y camina entre brasas. Su piel empieza a pulirse.</p>
+      </div>
+    </div>
+  </div>
+  <div class="footer"><span>RESCOLDO · Episodios</span><span>11</span></div>
+</section>
+
+<!-- 12 · EPISODIOS 5-6 -->
+<section class="page">
+  <div style="position:absolute; inset:0; display:grid; grid-template-columns:1fr 1fr;">
+    <div style="position:relative;">
+      <div class="bg shade-b" style="background-image:url(img/ape_03.jpg)"></div>
+      <div class="content" style="left:.6in; right:.45in; bottom:.6in;">
+        <div class="ep-n">05</div>
+        <div class="kicker" style="margin:6px 0 4px;">Sal y Mar · lo que conserva también cobra</div>
+        <h3>Lo que da y lo que cobra</h3>
+        <p class="xs" style="margin-top:8px;">A las salinas de Cuyutlán y al mar, de donde vienen las piedras. Cheque paga con su vida en el oleaje para devolverle a Lucía una piedra que el mar se llevó. Marcela, lisa, fría y casi sin rostro, sube al cráter para quedarse con el fuego. Lucía recibe la oferta: quedarse con la piedra y no volver a quemarse nunca.</p>
+      </div>
+    </div>
+    <div style="position:relative;">
+      <div class="bg shade-b" style="background-image:url(img/ton_26.jpg)"></div>
+      <div class="content" style="left:.45in; right:.6in; bottom:.6in;">
+        <div class="ep-n">06</div>
+        <div class="kicker" style="margin:6px 0 4px;">Brasa y Rescoldo · la distancia que necesita cuidado</div>
+        <h3>Tú te quedas cerca</h3>
+        <p class="xs" style="margin-top:8px;">La noche de la erupción. Los portadores devuelven sus piedras mientras TZOMÉ nombra sólo a los que llegaron: <em>"A ti sí te vi."</em> Tomás suelta la piedra de 1974. TZOMÉ revela lo que es. El relevo no es morir: es quedarse cerca. Una mano entra al cuadro y aviva la fogata. Coda: 2078, una niña recoge del mar una piedra negra y lisa.</p>
+      </div>
+    </div>
+  </div>
+  <div class="footer"><span>RESCOLDO · Episodios</span><span>12</span></div>
+</section>
+
+<!-- 13 · TRATAMIENTO I -->
+<section class="page">
+  <div style="position:absolute; left:0; top:0; bottom:0; width:3.6in; background:url(img/hue_21.jpg) center/cover;"></div>
+  <div class="content" style="left:4.05in; right:.6in; top:.5in;">
+    <div class="num">06 · TRATAMIENTO DEL EPISODIO 1</div>
+    <h3 style="font-size:24pt; margin-top:4px;">La montaña que ardía para nadie</h3>
+    <div class="rule" style="margin:10px 0 6px;"></div>
+    <div class="two xs">
+      <div class="scene">Cold open · Ladera del volcán · Noche · 1974</div>
+      <p>Un muchacho de dieciséis años, TOMÁS, corre cuesta arriba entre la milpa, apretando algo en el puño. El cielo es naranja. En la boca del cráter hay una luz que no parpadea como el fuego. Respira.</p>
+      <p>Una fila de trece siluetas sube hacia esa luz. Una mujer, TONA, voltea a buscarlo. No le grita: le hace con la mano el gesto que se le hace a un niño para que regrese a casa, y sigue subiendo.</p>
+      <p>Tomás abre el puño: una piedra negra, lisa, perfectamente fría en una noche que quema. Cierra la mano. Se queda donde está. La luz se traga a la fila. Tomás no se quema. A su alrededor, la milpa entera se enciende.</p>
+      <div class="scene">Título: RESCOLDO</div>
+      <div class="scene">Comala · Madrugada · Hoy</div>
+      <p>Alarma sísmica. Ceniza sobre las tejas como nieve sucia. Protección Civil evacúa las rancherías de la falda. LUCÍA ARCE (36) reparte agua a familias evacuadas; tiene una cicatriz de quemadura antigua que tapa con la manga. Una señora le ofrece café: <em>"Está caliente, mija."</em> Lucía: <em>"Por eso."</em></p>
+      <p>En el escalón de su puerta, envuelta en una hoja de maíz seca, una piedra negra del tamaño de un puño. Fría como el fondo de un río, bajo ceniza tibia. En la hoja, a lápiz: <em>El que cae.</em> En la banqueta de enfrente, un xolo gris que nunca había visto la mira.</p>
+      <div class="scene">Montaje · Los otros</div>
+      <p>La misma piedra, la misma hoja: DAFNE (24) en la recepción de un hotel, que la sube a historias en un minuto; un señor en el tablero de su camioneta; una adolescente dentro del refrigerador; CHEQUE (47) sobre el montón de sal que acaba de raspar en Cuyutlán.</p>
+    </div>
+  </div>
+  <div class="footer"><span>RESCOLDO · Episodio 1</span><span>13</span></div>
+</section>
+
+<!-- 14 · TRATAMIENTO II -->
+<section class="page">
+  <div style="position:absolute; right:0; top:0; bottom:0; width:3.6in; background:url(img/ape_08.jpg) center/cover;"></div>
+  <div class="content" style="left:.6in; right:4.05in; top:.5in;">
+    <div class="num">06 · TRATAMIENTO DEL EPISODIO 1</div>
+    <div class="two xs" style="margin-top:6px;">
+      <div class="scene">Casa de Lucía · Día</div>
+      <p>Lucía voltea tortillas en el comal con la piedra en la otra mano. Se quema, como siempre. Cambia la piedra de mano sin pensarlo y vuelve a voltear. No pasa nada. Apoya despacio la palma entera sobre el comal al rojo: ni dolor ni olor a piel. Cinco segundos, diez. Su expresión no es alegría: es algo más hondo y más asustado. Durante veinte años ha mantenido la distancia de todo lo que quema.</p>
+      <div class="scene">Carretera a la montaña · Tarde</div>
+      <p>ANSELMO (55) tira su piedra desde un puente: <em>"Ni madres."</em> Sube a la camioneta, pone el seguro, prende el radio. A través del parabrisas su cara empieza a brillar desde adentro, como un foco que se calienta. Los vidrios no se empañan ni se rompen. Afuera no hay humo. Adentro, en silencio, Anselmo arde.</p>
+      <div class="scene">Casa de Lucía · Noche</div>
+      <p>Apagón por la evacuación. Lucía prende una veladora. La llama se estira hacia ella y se aplana. Desde la flama, una voz sin edad y sin cuerpo:</p>
+      <p class="dlg"><b>TZOMÉ (V.O.)</b><br>Catorce. Creí que mandarían menos. O que alguno guardaría la piedra.</p>
+      <p class="dlg"><b>TZOMÉ (V.O.)</b><br>Ya se fue uno. La tiró al agua. No se tira. Se devuelve.</p>
+      <p class="dlg"><b>LUCÍA</b><br>¿A dónde?</p>
+      <p class="dlg"><b>TZOMÉ (V.O.)</b><br>Al lugar que dice su nombre. Tienen tres días. Después yo vuelvo abajo.</p>
+      <p class="dlg"><b>LUCÍA</b><br>¿Y si no?</p>
+      <p class="dlg"><b>TZOMÉ (V.O.)</b><br>Si no, el fuego se queda sin nadie. Otra vez.</p>
+      <p>La llama se apaga sola. En el bolsillo, la piedra late de frío como un corazón al revés.</p>
+    </div>
+  </div>
+  <div class="footer"><span>RESCOLDO · Episodio 1</span><span>14</span></div>
+</section>
+
+<!-- 15 · TRATAMIENTO III -->
+<section class="page">
+  <div class="bg shade-l" style="background-image:url(img/hue_23.jpg)"></div>
+  <div class="content" style="left:.6in; top:.5in; width:7.7in;">
+    <div class="num">06 · TRATAMIENTO DEL EPISODIO 1</div>
+    <div class="two xs" style="margin-top:6px;">
+      <div class="scene">Hotel · Noche</div>
+      <p>Dafne repasa su video del pasillo. En la reverberación del aire, sobre una veladora del altar del lobby, hay algo que a simple vista no estaba: una figura hecha de calor, sentada, mirando a la cámara. Dafne no tiene miedo. Sonríe: <em>"Sí existe."</em></p>
+      <div class="scene">Comala · Taller de Tomás · Noche</div>
+      <p>TOMÁS OCHOA (68) saca del horno perros de barro gorditos y los acomoda junto a cientos iguales, de toda una vida. Abre un cajón con llave: envuelta en una hoja de maíz de hace cincuenta y dos años, convertida en polvo, una piedra negra y lisa. No la toca. Se queda sentado en la oscuridad, como quien espera algo que lleva toda la vida esperando.</p>
+      <div class="scene">Fraccionamiento «Vista del Fuego» · Madrugada</div>
+      <p>La piedra está más fría cuando Lucía mira hacia la montaña, así que maneja guiándose por el frío. El xolo va en el asiento del copiloto; nadie lo subió. En la obra negra, bajo un espectacular con la sonrisa de MARCELA IRIBE (<em>"Vive cerca de lo extraordinario"</em>), hay un pozo recién abierto, perfectamente redondo.</p>
+      <p>Lucía baja. Abajo, en el tepetate: ollas rotas, perros de barro antiguos idénticos a los de Tomás, y un muro con catorce nichos y catorce nombres. Trece tienen polvo y ceniza. Uno, <em>El que guarda</em>, está vacío y limpio, como si alguien lo hubiera mantenido así medio siglo.</p>
+      <p>Lucía acerca la mano a su nicho. La piedra le quema de frío los dedos. Por primera vez tiene miedo de soltar algo. Arriba, el xolo mira hacia la montaña. El cráter se ilumina.</p>
+      <div class="scene">Negro</div>
+    </div>
+  </div>
+  <div class="footer"><span>RESCOLDO · Episodio 1</span><span>15</span></div>
+</section>
+
+<!-- 16 · EQUIPO + ESTADO -->
+<section class="page">
+  <div class="bg shade-full" style="background-image:url(img/ton_15.jpg)"></div>
+  <div class="content" style="left:.75in; right:.75in; top:.6in; display:grid; grid-template-columns:1.15fr 1fr; gap:.6in;">
+    <div>
+      <div class="num">07 · EQUIPO CREATIVO Y PRODUCTOR</div>
+      <h3 style="margin:8px 0 2px;">René Manuel Tortolero Roldán</h3>
+      <div class="kicker" style="font-size:9pt;">Creador · Guionista · Productor responsable</div>
+      <div class="rule"></div>
+      <p class="xs">Manzanillo, Colima. Creador del universo de RESCOLDO, que desarrolla desde 2026, primero como obra narrativa de autor y ahora como miniserie. Escribió la narrativa completa, la mitología propia, los textos de voz de TZOMÉ y una apertura audiovisual de muestra de 6 min 42 s. Autor y letrista de música original; creador y director de contenido en <em>Mi Pequeño Astronauta</em> (astronomía, ciencia y mitología). Licenciado en Derecho, con trayectoria jurídica y notarial, y formación en gastronomía: conocimiento directo del fuego, la cocina colimense, la herencia y los papeles que la regulan. Dirige <b>RT Studio Lab</b>.</p>
+      <div class="card" style="margin-top:12px;"><h4>Equipo en integración</h4><p class="xs">Coguionista o <i>script doctor</i> con experiencia en series de género · Productora o productor asociado en ficción seriada en México · Asesoría académica en arqueología e historia del Occidente de México.</p></div>
+    </div>
+    <div>
+      <div class="num">ESTADO DE DESARROLLO</div>
+      <div class="rule"></div>
+      <p class="xs">✓ Universo, mitología y reglas internas<br>✓ Arco completo y seis sinopsis<br>✓ Personajes principales con arco<br>✓ Tratamiento del episodio 1<br>✓ Voz y textos de TZOMÉ<br>✓ Material audiovisual de exploración, música original y desarrollo visual</p>
+      <div class="num" style="margin-top:18px;">SIGUIENTES PASOS</div>
+      <div class="rule"></div>
+      <p class="xs">1. Guion completo del episodio 1<br>2. Biblia completa con los catorce portadores<br>3. Asesoría arqueológica e histórica<br>4. Desarrollo visual de TZOMÉ, la ceniza y la tumba<br>5. Proof of concept del cold open de 1974</p>
+    </div>
+  </div>
+  <div class="footer"><span>RESCOLDO · Equipo</span><span>16</span></div>
+</section>
+
+<!-- 17 · CONTACTO / CIERRE -->
+<section class="page">
+  <div class="bg shade-b" style="background-image:url(img/ape_26.jpg)"></div>
+  <div class="content" style="left:.75in; right:.75in; top:1.5in; text-align:center;">
+    <div class="quote" style="font-size:34pt;">El fuego no se apagó.<br>Solo cambió de lugar.</div>
+  </div>
+  <div class="content" style="left:.75in; right:.75in; bottom:.85in; display:flex; justify-content:space-between; align-items:flex-end;">
+    <div>
+      <div class="num">08 · CONTACTO</div>
+      <p class="sm" style="margin-top:8px;"><b>René Manuel Tortolero Roldán</b><br>Creador, guionista y productor responsable<br>Manzanillo, Colima, México<br>[CORREO] · [TELÉFONO]</p>
+    </div>
+    <div style="max-width:5.3in; text-align:right;">
+      <p class="xs" style="color:var(--dim);">RESCOLDO es una obra original de René Manuel Tortolero Roldán. Su mitología es una invención contemporánea declarada como ficción, apoyada en datos públicos sobre Colima (volcanes gemelos, tumbas de tiro, perros de barro, salinas de Cuyutlán). No atribuye creencias, rituales ni personajes a ninguna comunidad real. Personajes, nombres y hechos son ficticios.</p>
+    </div>
+  </div>
+</section>
+
+</body>
+</html>
