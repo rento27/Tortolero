@@ -1,6 +1,6 @@
 {
   "name": "tortolero-commander",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Servidor MCP local (archivos, busqueda y terminal) sin dependencia de creditos ni servicios externos.",
   "type": "module",
   "license": "MIT",

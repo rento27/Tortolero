@@ -7,6 +7,7 @@ interface Session {
   command: string;
   child: ChildProcessWithoutNullStreams;
   pending: string;
+  history: string;
   exitCode: number | null;
   signal: string | null;
   startedAt: number;
@@ -17,7 +18,10 @@ const sessions = new Map<number, Session>();
 const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms));
 
 function append(session: Session, chunk: Buffer): void {
-  session.pending += chunk.toString("utf8");
+  const textChunk = chunk.toString("utf8");
+  session.pending += textChunk;
+  session.history += textChunk;
+  if (session.history.length > MAX_BUFFER_CHARS) session.history = session.history.slice(-MAX_BUFFER_CHARS);
   if (session.pending.length > MAX_BUFFER_CHARS) {
     session.pending = "[...salida recortada...]\n" + session.pending.slice(-MAX_BUFFER_CHARS);
   }
@@ -45,8 +49,8 @@ async function waitForOutput(session: Session, timeoutMs: number): Promise<void>
   }
 }
 
-export function startProcess(command: string, cwd: string): Session {
-  const child = spawn(command, { cwd, shell: true, env: process.env });
+export function startProcess(command: string, cwd: string, shell?: string): Session {
+  const child = spawn(command, { cwd, shell: shell ?? true, env: process.env });
   const pid = child.pid;
   if (pid === undefined) throw new Error(`No se pudo iniciar: ${command}`);
   const session: Session = {
@@ -54,6 +58,7 @@ export function startProcess(command: string, cwd: string): Session {
     command,
     child,
     pending: "",
+    history: "",
     exitCode: null,
     signal: null,
     startedAt: Date.now(),
@@ -75,8 +80,8 @@ function get(pid: number): Session {
   return s;
 }
 
-export async function run(command: string, cwd: string, timeoutMs: number) {
-  const session = startProcess(command, cwd);
+export async function run(command: string, cwd: string, timeoutMs: number, shell?: string) {
+  const session = startProcess(command, cwd, shell);
   await waitForOutput(session, timeoutMs);
   return { pid: session.pid, output: drain(session) };
 }
@@ -85,6 +90,21 @@ export async function readOutput(pid: number, timeoutMs: number) {
   const session = get(pid);
   await waitForOutput(session, timeoutMs);
   return drain(session);
+}
+
+/**
+ * Relee la salida ya producida por lineas, sin consumirla.
+ * offset negativo cuenta desde el final (como tail).
+ */
+export function readHistory(pid: number, offset: number, length: number): string {
+  const session = get(pid);
+  const lines = session.history.split("\n");
+  const total = lines.length;
+  const start = offset < 0 ? Math.max(0, total + offset) : Math.min(offset, total);
+  const slice = lines.slice(start, start + length);
+  const running = session.exitCode === null && session.signal === null;
+  const status = running ? "en ejecucion" : `terminado: codigo=${session.exitCode ?? "n/a"} senal=${session.signal ?? "n/a"}`;
+  return `[lineas ${start + 1}-${start + slice.length} de ${total}; proceso ${status}]\n${slice.join("\n")}`;
 }
 
 export async function sendInput(pid: number, input: string, timeoutMs: number) {

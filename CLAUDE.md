@@ -1,6 +1,6 @@
 # CLAUDE.md - AI Assistant Guide for Tortolero
 
-**Last Updated:** 2026-11-15
+**Last Updated:** 2026-11-30
 **Repository:** rento27/Tortolero
 **Status:** Primera version de tortolero-commander (servidor MCP local)
 
@@ -46,6 +46,7 @@ Tortolero/
 │   ├── paths.ts       # Politica de rutas permitidas/bloqueadas
 │   ├── files.ts       # Lectura, escritura, edicion y busqueda
 │   ├── processes.ts   # Procesos de shell
+│   ├── extras.ts      # Busquedas por sesion, configuracion, historial y procesos del sistema
 │   ├── http.ts        # Transporte HTTP sin estado con token (modo remoto)
 │   ├── token.ts       # Token de 256 bits en ~/.tortolero/token
 │   ├── tunnel.ts      # Quick Tunnel gratuito de cloudflared
