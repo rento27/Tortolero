@@ -6,20 +6,39 @@ Servidor MCP local que da a Claude acceso a archivos, busqueda y terminal de tu 
 
 | Herramienta | Que hace |
 |---|---|
-| `read_file` | Lee un archivo de texto (con `offset` y `length` en lineas) |
+| `read_file` | Lee texto (con `offset` y `length` en lineas; `offset` negativo lee desde el final), imagenes (png, jpg, gif, webp) y URL http(s) |
+| `read_multiple_files` | Lee varios archivos en una llamada |
 | `write_file` | Escribe o agrega a un archivo |
 | `edit_block` | Reemplaza texto exacto; falla si las coincidencias no son las esperadas |
 | `list_directory` | Lista una carpeta, con profundidad opcional |
 | `create_directory` | Crea carpetas |
 | `move_file` | Mueve o renombra, sin sobrescribir |
 | `get_file_info` | Tamano, fechas y permisos |
-| `search_files` | Busca por nombre |
-| `search_content` | Busca texto con regex dentro de archivos |
+| `start_search` | Inicia una busqueda en segundo plano, por nombre o por contenido |
+| `get_more_search_results` | Lee mas resultados de una busqueda |
+| `stop_search` | Detiene una busqueda |
+| `list_searches` | Lista las busquedas y su estado |
+| `search_files` | Busca por nombre (simple, espera al resultado) |
+| `search_content` | Busca texto con regex dentro de archivos (simple) |
 | `start_process` | Ejecuta un comando de shell |
-| `read_process_output` | Lee la salida nueva de un proceso |
+| `read_process_output` | Lee la salida nueva de un proceso, o relee la anterior por lineas |
 | `interact_with_process` | Envia entrada a un proceso en ejecucion |
-| `force_terminate` | Termina un proceso |
+| `force_terminate` | Termina un proceso iniciado con `start_process` |
 | `list_sessions` | Lista los procesos de la sesion |
+| `list_processes` | Lista los procesos del sistema |
+| `kill_process` | Termina cualquier proceso del sistema por pid |
+| `get_config` | Muestra la configuracion actual |
+| `set_config_value` | Cambia `blockedCommands`, `defaultShell` o `fileReadLineLimit` hasta reiniciar |
+| `get_recent_tool_calls` | Historial de llamadas de esta ejecucion |
+
+### Comparado con Desktop Commander
+
+Cubre sus herramientas de archivos, busqueda, terminal, procesos, configuracion e historial, con los mismos nombres. Diferencias:
+
+- No incluye `write_pdf`, `get_usage_stats` ni `give_feedback_to_desktop_commander`.
+- `read_file` no extrae texto de PDF, Word ni Excel.
+- `set_config_value` no cambia las carpetas permitidas: eso solo se hace con `TORTOLERO_ALLOWED_DIRS`, para que un cliente remoto no pueda ampliar su propio acceso.
+- La configuracion cambiada con `set_config_value` se pierde al reiniciar el servidor.
 
 ## Instalacion
 
@@ -90,12 +109,15 @@ Siempre estan bloqueadas `~/.ssh`, `~/.aws`, `~/.gnupg`, `~/.config/gcloud` y `~
 
 - Las herramientas de **archivos** solo operan dentro de `TORTOLERO_ALLOWED_DIRS`. Se resuelven enlaces simbolicos y `..` antes de comprobar, y hay pruebas para eso.
 - Las herramientas de **terminal no estan restringidas** por esas carpetas: un comando puede leer o borrar cualquier cosa que tu usuario pueda. Si no las necesitas, usa `TORTOLERO_DISABLE_PROCESS=1`.
+- `blockedCommands` (por defecto `sudo`, `dd`, `mkfs`, `shutdown` y similares; ver `get_config`) es una barrera contra errores, no una medida de seguridad: solo mira el nombre de cada comando y quien tenga la terminal puede cambiar la lista.
+- Leer URL con `read_file` solo esta disponible cuando la terminal esta habilitada; con `TORTOLERO_DISABLE_PROCESS=1` se desactiva para que el servidor no pueda alcanzar servicios de tu red.
 - Por stdio (Claude Desktop) es solo local: no abre puertos. El modo remoto es opcional y solo existe mientras ejecutes `npm run remote`.
 
 ## Limitaciones
 
 - Los procesos corren sin TTY: algunos REPL interactivos (por ejemplo `python` sin `-i`) no muestran prompt.
-- `read_file` rechaza binarios y archivos de mas de 2 MB.
+- `read_file` rechaza binarios que no sean imagenes, e imagenes de mas de 5 MB. Sin `length` devuelve como maximo 1000 lineas (`fileReadLineLimit`).
+- El historial de `get_recent_tool_calls` y la salida releible de cada proceso (ultimos 200 000 caracteres) viven en memoria.
 
 ## Desarrollo
 
